@@ -16,7 +16,7 @@
 - 🌱 Currently deepening backend skills - Node, Express, Java
 - 🧭 Exploring - Jest, Cypress
 - 💬 Ask me about React, frontend architecture, or animation with Framer Motion / GSAP
-- 📫 Open to remote roles
+- 📫 Open to remote roles & freelance projects
 - ⚡ Fun fact: the best thing about a boolean is even if you're wrong, you're only off by a bit
 
 <br>
